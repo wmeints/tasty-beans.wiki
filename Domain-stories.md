@@ -1,6 +1,12 @@
 # Domain stories
 
-## Coffee enthausiast
+On this page you can review the domain stories that we based the sample application on. These domain stories are 
+described here using the [domain storytelling technique](https://www.bol.com/nl/nl/p/domain-storytelling/9300000042916584/?bltgh=j-cCZyg9GROoe5NJioBFAw.2_9.10.ProductTitle).
+
+## User
+
+The user of recommend-coffee is a coffee enthausiast who wants to discover new coffees that they might like. For this
+purpose they can check-in with the coffee they bought so they get recommendations for other coffees they might like.
 
 ### Register account
 
@@ -11,6 +17,12 @@
 ### Review recommended coffee
 
 ## Store owner
+
+Store owners are regular uses, except that they have claimed one or more stores in the system. The reasoning here is
+that a store owner may some day buy coffee at home and check-in on the website to review that coffee.
+
+The primary goal for the store owner, however, is to use the system to determine which coffees are the most popular at
+their store so they can target their marketing and sales efforts in the right spots.
 
 ### Claim store
 
