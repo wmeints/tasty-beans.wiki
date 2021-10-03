@@ -10,7 +10,30 @@ purpose they can check-in with the coffee they bought so they get recommendation
 
 ### Register account
 
+![Register account domain story](images/register-account.jpg)
+
+#### Assumptions
+
+* The user has access to their e-mail account.
+
+#### Comments
+
+Users don't have to setup a password, we use temporary tokens to log the user in on the website. Because we use one-time
+passwords on the website, the user has to verify their account before the profile becomes active.
+
 ### Login on the website
+
+![Login on the website domain story](images/login.jpg)
+
+#### Assumptions
+
+* The coffee enthousiast has registered on the website.
+* The user profile for the user is activated.
+* The user has access to their e-mail address.
+
+#### Comments
+
+(None)
 
 ### Check-in
 
