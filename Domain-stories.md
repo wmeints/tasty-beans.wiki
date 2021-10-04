@@ -1,6 +1,6 @@
 # Domain stories
 
-On this page you can review the domain stories that we based the sample application on. These domain stories are 
+On this page you can review the domain stories that we based the sample application on. These domain stories are
 described here using the [domain storytelling technique](https://www.bol.com/nl/nl/p/domain-storytelling/9300000042916584/?bltgh=j-cCZyg9GROoe5NJioBFAw.2_9.10.ProductTitle).
 
 ## User
@@ -36,6 +36,18 @@ passwords on the website, the user has to verify their account before the profil
 (None)
 
 ### Check-in
+
+![Check in domain story](images/check-in.jpg)
+
+#### Assumptions
+
+* The user has an account and is logged in on the website
+* The coffee has been registered before and can be found in the system
+* The store has been registered before and can be found in the system
+
+#### Comments
+
+(None)
 
 ### Review recommended coffee
 
