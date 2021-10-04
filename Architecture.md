@@ -49,11 +49,11 @@ This search engine is easy to maintain for us and offers a wide set of options f
 
 ## Design decisions
 
-### Microservice architecture
+### Apply microservice architecture for the services
 
 While you could argue that this application is not large enough for microservices, we're still going with this design pattern because it's what most companies are doing these days. We want to demonstrate with this sample solution how to connect analytics and ML workloads to microservices.
 
-### Data lake
+### Use a data lake for centralized analytics
 
 We'll be using a central data lake for storing data that is indexed in the search engine and used in the MLOps processes.
 We do this because that seems to be the favorite way of storing analytics data these days and we want to demonstrate how to integrate a data lake
