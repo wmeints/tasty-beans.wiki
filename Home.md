@@ -1,1 +1,3 @@
-Welcome to the recommend-coffee wiki!
+Use this wiki to find background information for the recommend coffee demo application.
+
+* [Domain stories]
