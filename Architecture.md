@@ -21,9 +21,65 @@ Recommend coffee is in the business of helping customers to find the finest coff
 
 //TODO: Provide a context diagram that shows the relation between the store owners, the customers, and the system.
 
+### Technical context
+
+From a technical standpoint, we have a solution that's a mix of search, recommendations, and a regular set of microservices.
+The focus point of the solution is around the search and recommendation services.
+
+//TODO: Provide the technical overview of the solution.
+
 ## Solution strategy
 
+### Technology decisions
+
+#### Use .NET 6 for the microservices
+
+The business logic for the solution will be built using .NET 6 and C# 10. We want to use this framework as it demonstrates a modern way of building microservices that is easy to understand for most Microsoft developers.
+
+#### Use Python 3.9 and scikit-learn for the recommendation engine
+
+The recommendations will be generated from Python as this is a language that's widely used by data scientists and ML engineers.
+We'll use scikit-learn to implement the recommendation engine as this framework is the most popular. Also, Scikit-learn models are 
+the easiest to interpret using Explainable AI tools.
+
+#### Use Azure Cognitive Search to implement the search capabilities
+
+We'll be using Azure Cognitive Search to implement the search options in the application.
+This search engine is easy to maintain for us and offers a wide set of options for us to implement more complex search operations.
+
 ## Building blocks
+
+### Overview
+
+//TODO: Provide diagram
+
+### Search
+
+//TODO: Provide diagram
+
+### Recommendations
+
+//TODO: Provide diagram
+
+### Catalog
+
+//TODO: Provide diagram
+
+### Checkin
+
+//TODO: Provide diagram
+
+### Ratings
+
+//TODO: Provide diagram
+
+### Profile
+
+//TODO: Provide diagram
+
+### Authentication
+
+//TODO: Provide diagram
 
 ## Runtime scenarios
 
