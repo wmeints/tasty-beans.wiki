@@ -47,6 +47,18 @@ the easiest to interpret using Explainable AI tools.
 We'll be using Azure Cognitive Search to implement the search options in the application.
 This search engine is easy to maintain for us and offers a wide set of options for us to implement more complex search operations.
 
+## Design decisions
+
+### Microservice architecture
+
+While you could argue that this application is not large enough for microservices, we're still going with this design pattern because it's what most companies are doing these days. We want to demonstrate with this sample solution how to connect analytics and ML workloads to microservices.
+
+### Data lake
+
+We'll be using a central data lake for storing data that is indexed in the search engine and used in the MLOps processes.
+We do this because that seems to be the favorite way of storing analytics data these days and we want to demonstrate how to integrate a data lake
+into existing microservice architectures.
+
 ## Building blocks
 
 ### Overview
