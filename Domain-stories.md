@@ -1,5 +1,3 @@
-# Domain stories
-
 On this page you can review the domain stories that we based the sample application on. These domain stories are
 described here using the [domain storytelling technique](https://www.bol.com/nl/nl/p/domain-storytelling/9300000042916584/?bltgh=j-cCZyg9GROoe5NJioBFAw.2_9.10.ProductTitle).
 
