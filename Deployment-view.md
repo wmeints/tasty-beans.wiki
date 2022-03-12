@@ -1,11 +1,14 @@
-In this section, we'll cover how the recommend-coffee sample solution is deployed. There are separate layers of deployment for this solution. First, there's the set of Azure resources used in the solution. Second, there's a layer of resources on top of the Azure resources. These resources are deployed in Kubernetes.
+In this section, we'll cover how the deployment of the sample solution. 
+
+There are two layers of deployment for this solution. First, there's the set of Azure resources used in the solution.
+Second, there's a layer of resources on top of the Azure resources. These resources are deployed in Kubernetes.
 
 ## Azure resources
 
 Application infrastructure and runtime infrastructure components are deployed as Azure resources in the solution.
 Please review the diagram below to get an overview of the application and runtime infrastructure for the solution.
 
-//TODO: Diagram
+![Resource groups](Images/resource-groups.png)
 
 ## Kubernetes resources
 
