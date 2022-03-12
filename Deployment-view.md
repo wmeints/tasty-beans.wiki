@@ -1,4 +1,4 @@
-In this section, we'll cover how the deployment of the sample solution. 
+In this section, we'll cover the deployment of the sample solution. 
 
 There are two layers of deployment for this solution. First, there's the set of Azure resources used in the solution.
 Second, there's a layer of resources on top of the Azure resources. These resources are deployed in Kubernetes.
