@@ -64,6 +64,12 @@ Wait for the pods to reach the running state. You can use the following command 
 kubectl get pods -n metallb-system --watch
 ```
 
+After the pods have reached ready state, apply the following manifest to enable the load balancer.
+
+```console
+kubectl apply -f https://kind.sigs.k8s.io/examples/loadbalancer/metallb-configmap.yaml
+```
+
 You're done setting up the Kind cluster. Happy coding!
 
 ## MicroK8S
