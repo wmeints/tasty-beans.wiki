@@ -115,6 +115,8 @@ Microk8s has specific commands to enable istio on the cluster. You can use the f
 microk8s enable istio
 ```
 
+Please note, you don't need to run the `./deploy-istio.ps1` command when using this option.
+
 ## Docker for Windows
 
 ### Installing Kubernetes
