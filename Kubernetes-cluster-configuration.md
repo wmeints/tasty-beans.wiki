@@ -107,6 +107,14 @@ microk8s enable metallb
 
 When asked, enter the following IP-range: `172.19.255.200-172.19.255.250`.
 
+### Enabling istio
+
+Microk8s has specific commands to enable istio on the cluster. You can use the following command to install istio on the Kubernetes cluster:
+
+```console
+microk8s enable istio
+```
+
 ## Docker for Windows
 
 ### Installing Kubernetes
