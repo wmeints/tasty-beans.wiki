@@ -66,7 +66,41 @@ kubectl get pods -n metallb-system --watch
 
 You're done setting up the Kind cluster. Happy coding!
 
-## microk8s
+## MicroK8S
+
+Microk8s is a Kubernetes solution to run the container orchestrator on an edge device or on your local machine. I'm assuming you'll use Ubuntu to install microk8s. Please note that this tool also works on Mac and Windows. For instructions to install this tool on other OSes, please follow [this guide](https://microk8s.io/).
+
+### Installing MicroK8s
+
+You can install the microk8s bits using a snap package. Execute the following command to install the cluster:
+
+```console
+ sudo snap install microk8s --classic 
+```
+
+The microk8s executable requires sudo without special intervention. To run microk8s as a regular user, execute the following commands:
+
+```console
+sudo usermod -a -G microk8s `whoami`
+sudo chown -f -R `whoami` ~/.kube
+newgrp microk8s
+```
+
+Next, execute the following command to retrieve the status of the cluster:
+
+```console
+microk8s status --wait
+```
+
+### Configuring LoadBalancer support
+
+You'll need to take an extra step to enable LoadBalancer support. Execute the following command to install the metallb load balancer:
+
+```console
+microk8s enable metallb
+```
+
+When asked, enter the following IP-range: `10.64.140.43-10.64.140.49,192.168.0.105-192.168.0.111`.
 
 ## Docker for Windows
 
