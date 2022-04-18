@@ -3,7 +3,6 @@ This page explains various scenarios to run the recommend-coffee locally. Althou
 * [Kind](#kind)
 * [Microk8s](#microk8s)
 * [Docker for Windows](#docker-for-windows)
-* [Minikube](#minikube)
 
 ## Kind
 
@@ -124,5 +123,3 @@ No additional steps are required to make Kubernetes work in this mode.
 ### Memory and CPU configuration
 
 You may need to adjust the amount of memory that's available to Docker for Windows. You can find the settings for CPU and memory in the Docker for Windows settings window.
-
-## Minikube
