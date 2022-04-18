@@ -70,4 +70,15 @@ You're done setting up the Kind cluster. Happy coding!
 
 ## Docker for Windows
 
+### Installing Kubernetes
+
+To install Kubernetes on Docker for Windows, you need to enable it in the settings panel. Open up the settings panel and select `Kubernetes` on the left side of the window.
+
+![image](https://user-images.githubusercontent.com/1550763/163763279-36e38eee-fb5a-4a11-b3d2-04b8ca13418d.png)
+
+Next, check the box `Enable Kubernetes`. 
+Finally, click `Apply & Restart`.
+
+No additional steps are required to make Kubernetes work in this mode.
+
 ## Minikube
