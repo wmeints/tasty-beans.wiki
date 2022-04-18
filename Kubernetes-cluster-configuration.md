@@ -106,7 +106,7 @@ You'll need to take an extra step to enable LoadBalancer support. Execute the fo
 microk8s enable metallb
 ```
 
-When asked, enter the following IP-range: `10.64.140.43-10.64.140.49,192.168.0.105-192.168.0.111`.
+When asked, enter the following IP-range: `172.19.255.200-172.19.255.250`.
 
 ## Docker for Windows
 
