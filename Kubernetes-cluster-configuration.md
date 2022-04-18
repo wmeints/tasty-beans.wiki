@@ -1,0 +1,73 @@
+This page explains various scenarios to run the recommend-coffee locally. Although we recommend, that you set up a cluster in Azure it is possible to run on your development machine. We'll cover the following scenarios:
+
+* [Kind](#kind)
+* [Microk8s](#microk8s)
+* [Docker for Windows](#docker-for-windows)
+* [Minikube](#minikube)
+
+## Kind
+
+### Installing kind
+
+You can download Kind from [the website](https://kind.sigs.k8s.io/docs/user/quick-start/#installation). Please follow the instructions to get the binaries on your system. Once you have the binaries, you can create the cluster.
+
+### Configuring the cluster
+
+Start by creating a `config.yml` file with the following content:
+
+```yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+- role: worker
+  image: kindest/node:v1.23.4@sha256:0e34f0d0fd448aa2f2819cfd74e99fe5793a6e4938b328f657c8e3f81ee0dfb9
+- role: worker
+  image: kindest/node:v1.23.4@sha256:0e34f0d0fd448aa2f2819cfd74e99fe5793a6e4938b328f657c8e3f81ee0dfb9
+- role: worker
+  image: kindest/node:v1.23.4@sha256:0e34f0d0fd448aa2f2819cfd74e99fe5793a6e4938b328f657c8e3f81ee0dfb9
+```
+
+This configuration produces a 4 node cluster, one control-plane node and three worker nodes.
+Let's take a look at starting the cluster.
+
+### Running the cluster
+
+With the config available, you can start the cluster with the following command:
+
+```console
+kind create cluster --config config.yml
+```
+
+It will take a while for the cluster to become available. After it's ready, you can configure the loadbalancer support.
+
+### Configuring LoadBalancer support
+
+The sample solution relies on `LoadBalancer` services to expose gateways that route traffic into the cluster.
+You'll need to configure the metallb load balancer for this.
+
+First, create the metallb manifests:
+
+```console
+kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.12.1/manifests/namespace.yaml
+```
+
+Next, apply the metallb manifest to deploy the necessary pods:
+
+```console
+kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.12.1/manifests/metallb.yaml
+```
+
+Wait for the pods to reach the running state. You can use the following command to wait for the pods to become available:
+
+```console
+kubectl get pods -n metallb-system --watch
+```
+
+You're done setting up the Kind cluster. Happy coding!
+
+## microk8s
+
+## Docker for Windows
+
+## Minikube
