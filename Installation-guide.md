@@ -97,4 +97,5 @@ You can verify the results by following these additional steps:
 
 Find a trace with 57 spans (it contains the path `/registration/`). Click on it to open the details screen. You should see a screen that is similar to the image below.
 
-![Trace details for register subscription](https://user-images.githubusercontent.com/1550763/164165988-004d1135-6cdc-42ed-b01a-2a2f15c36aae.png)
+![Screen showing trace details for the register subscription operation](https://user-images.githubusercontent.com/1550763/164166160-e9433233-d810-4002-a59e-3d92ac05c1da.png)
+
