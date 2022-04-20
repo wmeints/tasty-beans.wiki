@@ -99,3 +99,4 @@ Find a trace with 57 spans (it contains the path `/registration/`). Click on it 
 
 ![Screen showing trace details for the register subscription operation](https://user-images.githubusercontent.com/1550763/164166160-e9433233-d810-4002-a59e-3d92ac05c1da.png)
 
+That's it, you have a fake solution for selling coffee subscriptions.
