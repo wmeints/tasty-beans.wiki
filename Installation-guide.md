@@ -53,7 +53,7 @@ Use the following command to build the images:
 
 Once the script is completed successfully, we can deploy the solution to Kubernetes.
 
-### Deploying the solution
+### Deploying the Helm chart
 
 Use the following command to deploy the docker images and other components to the Kubernetes cluster:
 
