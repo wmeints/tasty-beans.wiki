@@ -44,7 +44,7 @@ Now that you have an understanding of setting up the simulation, let's explain h
 The simulation is made out of two parts:
 
 - The [Simulator] that controls the population of customers and routes traffic between the simulation and other services.
-- The [Customer] that controls the behavior of a customer based on a [CustomerProfile]
+- The [Customer][CUSTOMER_CODE] that controls the behavior of a customer based on a [CustomerProfile]
 
 We're using Actors to implement the simulation based on [Akka.NET][AKKA_NET]
 
@@ -83,4 +83,6 @@ for further simulation.
 
 The speed of the simulation is controlled by the `timer` micro-service. If you want to change the simulation speed you'll have to update the configuration of the `timer` service.
 
+[SIMULATOR_CODE]: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/application/Services/Simulation/Simulator.cs
+[CUSTOMER_CODE]: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/domain/Aggregates/CustomerAggregate/Customer.cs
 [AKKA_NET]: https://getakka.net/index.html
