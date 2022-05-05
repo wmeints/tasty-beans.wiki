@@ -71,4 +71,16 @@ their subscription.
 We're using a random rating as we don't have data to simulate customer ratings. We'll add this in a future release of
 the demo.
 
+### The simulator actor
+
+The simulator actor controls the whole population. Whenever you start a simulation we'll perform the following operations:
+
+- First, we'll register `n` customers in the application.
+- When a `customermanagement.customer.registered.v1` event is received, we attach a customer actor to the registered customer.
+
+After these steps, the simulation is running. Any events related to customers, shipments, and shipping orders are forwarded to the customer
+for further simulation. 
+
+The speed of the simulation is controlled by the `timer` micro-service. If you want to change the simulation speed you'll have to update the configuration of the `timer` service.
+
 [AKKA_NET]: https://getakka.net/index.html
