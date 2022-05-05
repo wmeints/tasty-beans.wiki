@@ -3,7 +3,7 @@ This section covers the scripts available in the root of the repository. These s
 This solution includes several useful scripts:
 
 * `build-images.ps1`  
-  This script builds the docker images for the solution.
+  This script builds the docker images for the solution. You can use `-ReleaseVersion` to build a specific tag, `-ServiceName` to build a specific service and `-ContainerRegistry` to change the registry to build for.
 * `remove-chart.ps1`  
   This script removes the deployed Helm chart from your Kubernetes cluster. You
   can use this script as a cleanup if you're using your Kubernetes installation
@@ -18,8 +18,6 @@ This solution includes several useful scripts:
 * `deploy-dapr.ps1`  
   This script deploys the Dapr operator on your Kubernetes cluster without
   high-availability.
-* `deploy-otel.ps1`  
-  This script deploys the OpenTelemetry operator to the Kubernetes cluster.
 * `deploy-chart.ps1`  
   This script deploys the application chart to your Kubernetes cluster. You can
   choose to deploy the latest version of a specific version by providing the
