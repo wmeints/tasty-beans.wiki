@@ -1,3 +1,1 @@
-Use this wiki to find background information for the recommend coffee demo application.
-
-* [Architecture documentation](./architecture/index.md)
+Use this wiki to find background information for the TastyBeans demo application.
