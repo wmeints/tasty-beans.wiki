@@ -66,8 +66,8 @@ Use the following command to deploy the docker images and other components to th
 Add the following entries to your host file to access the solution:
 
 ```text
-127.0.0.1	recommend.coffee
-127.0.0.1   identity.recommend.coffee
+127.0.0.1    recommend.coffee
+127.0.0.1    identity.recommend.coffee
 ```
 
 Please note that you may need a different IP if you're using Minikube, kind, or a remote cluster!
