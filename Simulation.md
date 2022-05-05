@@ -85,5 +85,5 @@ The speed of the simulation is controlled by the `timer` micro-service. If you w
 
 [SIMULATOR_CODE]: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/application/Services/Simulation/Simulator.cs
 [CUSTOMER_CODE]: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/domain/Aggregates/CustomerAggregate/Customer.cs
-CUSTOMER_PROFILE_CODE: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/domain/Aggregates/CustomerAggregate/CustomerProfile.cs
+[CUSTOMER_PROFILE_CODE]: https://github.com/wmeints/tasty-beans/blob/main/services/simulation/src/domain/Aggregates/CustomerAggregate/CustomerProfile.cs
 [AKKA_NET]: https://getakka.net/index.html
