@@ -44,25 +44,13 @@ It will take a while for the cluster to become available. After it's ready, you 
 The sample solution relies on `LoadBalancer` services to expose gateways that route traffic into the cluster.
 You'll need to configure the metallb load balancer for this.
 
-First, create the metallb manifests:
+Run the command:
 
-```console
-kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.12.1/manifests/namespace.yaml
+```
+make install-metallb
 ```
 
-Next, apply the metallb manifest to deploy the necessary pods:
-
-```console
-kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.12.1/manifests/metallb.yaml
-```
-
-Wait for the pods to reach the running state. You can use the following command to wait for the pods to become available:
-
-```console
-kubectl get pods -n metallb-system --watch
-```
-
-After the pods have reached ready state, apply the following manifest to enable the load balancer.
+Wait for all the pods in the `metallb-system` namespace to reach the ready state. Next, apply the following manifest to enable the load balancer.
 
 ```console
 kubectl apply -f https://kind.sigs.k8s.io/examples/loadbalancer/metallb-configmap.yaml
