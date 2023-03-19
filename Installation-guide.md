@@ -21,7 +21,7 @@ We use a service mesh to solve several cross-cutting concerns in the infrastruct
 Execute the following script to install the service mesh:
 
 ```console
-./deploy-istio.ps1
+make install-istio
 ```
 
 After installing the service mesh components, it's time to install the Dapr services.
@@ -36,7 +36,7 @@ Another critical component of the solution is Dapr. We use Dapr to solve another
 Execute the following command to install Dapr.
 
 ```console
-./deploy-dapr.ps1
+make install-dapr
 ```
 ## Deploying the solution
 
@@ -48,7 +48,7 @@ Please follow the instructions in the following sections to build and install th
 Use the following command to build the images:
 
 ```console
-./build-images.ps1
+make docker-images
 ```
 
 Once the script is completed successfully, we can deploy the solution to Kubernetes.
